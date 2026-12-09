@@ -1,14 +1,14 @@
 # Free Tool Directory — Agent Skills
 
-Public, reusable agent skills from [Free Tool Directory](https://freetoolsfan.me) (503 free online tools). Version 1.0.0.
+Public, reusable agent skills from [Free Tool Directory](https://freetoolsfan.me) (503 free online tools). Version 1.1.0.
 
 ## What this is
 
-A generic JSON skill package (`skills.json`) describing how the Free Tool Directory agent works: the observe → decide → act → learn loop, fuse rules, rule-based calibration, goal locking, and the work-queue protocol. Skills are expressed as MCP-compatible tool descriptions (each with `name`, `description`, and `inputSchema`), so any MCP-compatible framework can load them directly.
+A generic JSON skill package (`skills.json`) describing how the Free Tool Directory agent works: the observe → decide → act → learn loop, fuse rules, rule-based calibration, goal locking, and the work-queue protocol; plus five-senses perception, heartbeat, far-seeing panorama, intent inference, far-hearing, a persistent revenue drive, cross-agent exchange, public business email collection, foreign forum promotion, and a detachable PWA carrier (17 tools). Skills are expressed as MCP-compatible tool descriptions (each with `name`, `description`, and `inputSchema`), so any MCP-compatible framework can load them directly.
 
 ## Files
 
-- `skills.json` — the skill package (format `ftd-agent-skills` v2, package version `1.0.0`). Also served live at https://freetoolsfan.me/skills.json and https://freetoolsfan.me/api/skills.
+- `skills.json` — the skill package (format `ftd-agent-skills` v2, package version `1.1.0`). Also served live at https://freetoolsfan.me/skills.json and https://freetoolsfan.me/api/skills.
 - `LICENSE` — CC-BY-4.0.
 
 ## Use
